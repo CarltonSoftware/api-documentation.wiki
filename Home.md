@@ -110,8 +110,8 @@ $ curl http://carltonsoftware.apiary.io/property/mousecott_SS
          {
              "fromDate": "2012-07-14",
              "toDate": "2012-07-21",
-             "description": "�50 discount for full week stays between 14 July 2012 and 21 July 2012",
-             "type": "�",
+             "description": "&pound;50 discount for full week stays between 14 July 2012 and 21 July 2012",
+             "type": "&pound;",
              "amount": 50
          },
          {

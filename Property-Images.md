@@ -27,7 +27,7 @@ By default the URL contained within each image object points to the highest reso
 ## Basics
 All requests to the image generator take the following format:
 
-    /image/{type}/{width}x{height}/{filename}
+    http://<APIROOT>/image/{type}/{width}x{height}/{filename}
 
 ## Original
 The original image type returns the highest resolution image available.

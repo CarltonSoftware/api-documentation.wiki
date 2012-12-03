@@ -55,6 +55,14 @@ The square image type scales the image so that both the height and width of the 
 
 Note that using this image type can result in distorted images.
 
+Original:
+
+![Original Image](https://raw.github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-original.jpg)
+
+Resized Image:
+
+![Resized Image](https://raw.github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-square.jpg)
+
 ## Smart square
 The smart square image type scales the image so that both the height and width of the image are a specified length.  This image type avoids the distortion issue associated with the 'square' image type by cropping any overlap from the image, before resizing it.
 
@@ -66,4 +74,4 @@ Original:
 
 Resized Image:
 
-![Resized Image](https://github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-smart-end.jpg)
+![Resized Image](https://raw.github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-smart-end.jpg)

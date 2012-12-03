@@ -26,8 +26,6 @@ $ curl http://carltonsoftware.apiary.io/property/mousecott_SS
 
 **Request (using the PHP curl plugin)**
 ```php
-<?php
-
 //The URI to request
 $uri = 'http://carltonsoftware.apiary.io/property/mousecott_SS';
 

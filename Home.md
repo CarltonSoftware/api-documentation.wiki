@@ -3,7 +3,7 @@ The **tabs** API provides a simple way for developers to make use of data contai
 
 # Getting Started
 ## Obtain an API key
-You will need to get the customer that you are developing on behalf of to request an API key for you.  Please provide the following information:
+In order to get started using the API you will first need an API key.  You will need to get the customer whom you are developing on behalf of to request an API key for you.  Please provide the following information along with your request:
 * Your name and contact details
 * Type of application being developed (website, iPhone app, etc)
 * IP addresses of servers that will require access to the API

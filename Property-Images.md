@@ -1,4 +1,4 @@
-Within a property object, you will find an array of property images.
+Within a property object, you will find an ordered array of property images.
 
 ```json
 "images": [
@@ -20,3 +20,40 @@ Within a property object, you will find an array of property images.
         }
     ],
 ```
+
+# Resizing and cropping images
+By default the URL contained within each image object points to the highest resolution version of the image stored by the API.  By adjusting the URL however, it is possible to get the API to resize and crop images to dimensions that suit your use.  Listed below are the different types
+
+## Basics
+All requests to the image generator take the following format:
+
+    /image/{type}/{width}x{height}/{filename}
+
+## Original
+The original image type returns the highest resolution image available.
+
+    /image/original/1x1/{filename}
+
+Note that the 'width' and 'height' fields are ignored
+
+## Fixed width
+The fixed width image type scales the image so that the width of the image is a set length.  To return an image that is 400px wide, you would use the following:
+
+    /image/w/400x1/{filename}
+
+## Fixed height
+The fixed height image type scales the image so that the height of the image is a set length.  To return an image that is 550px tall, you would use the following:
+
+    /image/w/1x550/{filename}
+
+Note that the 'width' field is ignored.
+
+## Square
+The square image type scales the image so that both the height and width of the image are a specified length.  To return an image that is 500px wide and 300px tall, you would use the following.
+
+    /image/square/500x300/{filename}
+
+Note that using this image type can result in distorted images.
+
+## Smart square
+The smart square image type scales the image so that both the height and width of the image are a specified length.  This image type avoids the distortion issue associated with the 'square' image type by cropping any overlap from the image, before resizing it.

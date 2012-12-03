@@ -40,11 +40,11 @@ curl_setopt($ch, CURLOPT_URL, $uri);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 curl_setopt($ch, CURLOPT_TIMEOUT, '3');
 
-//Perform the request, and assign the response to $content
-$content = curl_exec($ch);
+//Perform the request, and assign the response to $response
+$response = curl_exec($ch);
 
 //Print out the response
-print $content;
+print $response;
 ```
 
 **Response**

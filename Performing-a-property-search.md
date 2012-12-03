@@ -139,7 +139,7 @@ with six coordinates (three pairs, three corners):
 
 This will return all properties within that polygon on a world map.
 
-## Pagination
+# Pagination
 Paginating search results is supported on the API level. This allows for
 faster searches as not all results need to be gathered at once. The API
 has a parameter called **page** which can be assigned a numeric value to
@@ -181,7 +181,7 @@ to the number of values used to sort, however bear in mind that URLs cannot
 exceed 2000 characters.
 
 
-## Sorting Value List
+# Sorting Searches
 The API supports sorting by almost any attribute. Here we list some of the
 main ones:
 
@@ -201,7 +201,7 @@ Sort by rating:
     http://<APIROOT>/property?orderBy=stars_asc
     http://<APIROOT>/property?orderBy=stars_desc
 
-## Persisting Searches
+# Persisting Searches
 Every search has an ID assigned to it. If no ID is specified in the URL
 parameter searchId, a new search ID is generated and returned in the body
 of the search results keyed as searchID. To use an existing search ID we must

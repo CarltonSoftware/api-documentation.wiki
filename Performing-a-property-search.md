@@ -1,8 +1,6 @@
-### 3.0 Property ###
-This section contains documentation about the URL routes under */property*.
+This page explains how you can use the API to perform searches for properties.
 
-
-#### 3.1 /property ####
+#### /property ####
 Lists all properties.
 
 The API should output results of all properties in the API along with
@@ -22,7 +20,7 @@ Most of these are self-explanatory. The results key contains all the
 properties returned. See 3.2 for information about properties.
 
 
-##### 3.1.1 Filtering results #####
+##### Filtering results #####
 It is possible to filter the results by a large number of attributes relating
 to properties. This is done by passing in a list of one or more filter
 keys and values as a parameter in the URL. To illustrate, get all properties
@@ -67,7 +65,7 @@ allow pets and have four or more bedrooms:
     APIROOT/property?filter=pets=true:bedrooms=>4
 
 
-##### 3.1.2 Filter Keys and Values #####
+##### Filter Keys and Values #####
 Here is a list of filter keys and their possible values. This does not include
 special attributes which are set in TABS as there are too many of them and
 they are not always the same between TABS installations.
@@ -171,7 +169,7 @@ with six coordinates (three pairs, three corners):
 This will return all properties within that polygon on a world map.
 
 
-##### 3.1.3 Pagination #####
+##### Pagination #####
 Paginating search results is supported on the API level. This allows for
 faster searches as not all results need to be gathered at once. The API
 has a parameter called **page** which can be assigned a numeric value to
@@ -193,7 +191,7 @@ There is no limit on the page size but larger page sizes may take seconds to
 generate.
 
 
-##### 3.1.4 Sorting Results #####
+##### Sorting Results #####
 It is possible to sort the properties returned by the API by a number of
 attributes, see 3.1.5 for a list. One of the most commonly used sorting
 methods is by price:
@@ -219,7 +217,7 @@ to the number of values used to sort, however bear in mind that URLs cannot
 exceed 2000 characters.
 
 
-##### 3.1.5 Sorting Value List #####
+##### Sorting Value List #####
 The API supports sorting by almost any attribute. Here we list some of the
 main ones:
 
@@ -244,7 +242,7 @@ Sort by rating:
     APIROOT/property?orderBy=stars_desc
 
 
-##### 3.1.6 Search ID #####
+##### Search ID #####
 Every search has an ID assigned to it. If no ID is specified in the URL
 parameter searchId, a new search ID is generated and returned in the body
 of the search results keyed as searchID. To use an existing search ID we must

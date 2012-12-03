@@ -191,14 +191,17 @@ Sort by price:
 
 Sort by the number of people that can be accommodated by the property:
     http://<APIROOT>/property?orderBy=accom_asc
+
     http://<APIROOT>/property?orderBy=accom_desc
 
 Sort by number of bedrooms:
     http://<APIROOT>/property?orderBy=bedrooms_asc
+
     http://<APIROOT>/property?orderBy=bedrooms_desc
 
 Sort by rating:
     http://<APIROOT>/property?orderBy=stars_asc
+
     http://<APIROOT>/property?orderBy=stars_desc
 
 # Persisting Searches

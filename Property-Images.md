@@ -61,7 +61,9 @@ The smart square image type scales the image so that both the height and width o
     /image/tocc/500x300/{filename}
 
 Original:
+
 ![Original Image](https://raw.github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-original.jpg)
 
 Resized Image:
-![Resized Image](https://github.com/CarltonSoftware/api-documentation/blob/master/wiki-images/1212-smart-end.jpg)
+
+![Resized Image](https://github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-smart-end.jpg)

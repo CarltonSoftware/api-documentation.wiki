@@ -2,6 +2,7 @@ This page explains how you can use the API to perform searches for properties.
 
 # Basics #
 All property searches are done via the 'property' endpoint
+
     http://<APIROOT>/property
 
 Without any parameters, the API will output a paginated list of all properties in the API along with
@@ -24,7 +25,8 @@ It is possible to filter the results by a large number of attributes relating
 to properties. This is done by passing in a list of one or more filter
 keys and values as a parameter in the URL. To illustrate, get all properties
 that allow pets:
-    APIROOT/property?filter=pets=true
+
+    http://<APIROOT>/property?filter=pets=true
 
 ## Boolean filters
 Attributes which are core to the property object will use true and false
@@ -37,6 +39,7 @@ values.
 Filter values can be slightly different when dealing with numeric attributes,
 such as bedrooms. For example, we might want to search for properties with
 four or more bedrooms. To accomplish this we use the greater-than sign:
+
     http://<APIROOT>/property?filter=bedrooms=>4
 
 This can be done usin the less-than sign as well to search for less than four
@@ -46,6 +49,7 @@ with exactly four bedrooms.
 ## String filters
 String filters are quite straightforward in the sense that the format is just
 key=value. To illustrate we search for a property by property reference:
+
     http://<APIROOT>/property?filter=reference=AW201
 
 ## Multiple filters
@@ -53,6 +57,7 @@ It is possible to group multiple filters by breaking them up with a colon.
 There is no limit as to how many filters can be used, however, URLs cannot
 exceed 2000 characters. To illustrate this we search for properties that
 allow pets and have four or more bedrooms:
+
     http://<APIROOT>/property?filter=pets=true:bedrooms=>4
 
 ## Filter Keys and Values ##
@@ -66,15 +71,19 @@ filters described in 3.1.1 apply to these. Bear in mind that the values can be
 true/false or Y/N.
 
 Whether pets are allowed or not:
+
     http://<APIROOT>/property?filter=pets=true
 
 Whether the property is promoted (featured) or not:
+
     http://<APIROOT>/property?filter=promote=true
 
 Whether smoking is allowed or not:
+
     http://<APIROOT>/property?filter=smoking=Y
 
 Whether properties have a special offer or not:
+
     http://<APIROOT>/property?filter=specialOffer=Y
 
 **List of numeric filters**
@@ -82,12 +91,15 @@ This is a list of all numeric filters in the API. The rules regarding numeric
 filters described in 3.1.1 apply to these.
 
 The number of people that the property accommodates:
+
     http://<APIROOT>/property?filter=accommodates=1
 
 The number of bedrooms in the property:
+
     http://<APIROOT>/property?filter=bedrooms=1
 
 The rating on the property:
+
     http://<APIROOT>/property?filter=rating=1
 
 **List of string filters**
@@ -95,15 +107,19 @@ This is a list of all string filters in the API. The rules regarding string
 filters described in 3.1.1 apply to these.
 
 The area the property is in, by the area code:
+
     http://<APIROOT>/property?filter=area=EDR
 
 The location the property is in, by the location code:
+
     http://<APIROOT>/property?filter=area=HON
 
 The property reference:
+
     http://<APIROOT>/property?filter=reference=AW201
 
 The property name. This filter uses LIKE so partial matches are returned:
+
     http://<APIROOT>/property?filter=name=Mouse Cott
 
 ## Availability filters
@@ -116,7 +132,9 @@ in the format YYYY-MM-DD.
 
 To illustrate this we search for properties which are available for 7 days
 following 5th October 2012:
+
     http://<APIROOT>/property?filter=fromDate=2012-10-05
+
     http://<APIROOT>/property?filter=fromDate=2012-10-05:nights=7:toDate=2012-10-12
 
 These two queries should return the same results as they are identical.
@@ -126,6 +144,7 @@ amount of nights between two given dates where the difference between those
 dates is greater than the amount of nights specified. To illustrate this we
 filter by properties available for three days between 5th October 2012 and
 25th October 2012:
+
     http://<APIROOT>/property?filter=fromDate=2012-10-05:nights=3:toDate=2012-10-25
 
 ## Polygon filter (map draw)
@@ -135,6 +154,7 @@ the key polygon and takes in a comma separated list of coordinates. The
 coordinates provided must be at least six (three pairs) since a polygon has
 to have at least three corners. To illustrate we show an example of a polygon
 with six coordinates (three pairs, three corners):
+
     http://<APIROOT>/property?filter=polygon=52.666,1.280,52.597,1.230,52.625,1.451
 
 This will return all properties within that polygon on a world map.
@@ -150,9 +170,11 @@ The page parameter defaults to 1 if it is not specified and the pageSize
 parameter defaults to 10 although this might be configurable in the future.
 
 To illustrate this we create a request asking for page three of the API:
+
     http://<APIROOT>/property?page=3
 
 And with 20 properties per page:
+
     http://<APIROOT>/property?page=3&pageSize=20
 
 There is no limit on the page size but larger page sizes may take seconds to
@@ -162,17 +184,21 @@ generate.
 It is possible to sort the properties returned by the API by a number of
 attributes, see 3.1.5 for a list. One of the most commonly used sorting
 methods is by price:
+
     http://<APIROOT>/property?orderBy=price
 
 This will order the properties by their minimum price in ascending order. By
 default sorting will be ascending. It is possible to specify whether the
 results are sorted in ascending or descending order by appending _asc or _desc
 to the value:
+
     http://<APIROOT>/property?orderBy=price_asc
+
     http://<APIROOT>/property?orderBy=price_desc
 
 It is also possible to sort by multiple attributes by separating them with a
 colon:
+
     http://<APIROOT>/property?orderBy=price_asc:bedrooms_desc
 
 The sorting values will be used in the order they are specified, in the
@@ -186,20 +212,25 @@ The API supports sorting by almost any attribute. Here we list some of the
 main ones:
 
 Sort by price:
+
     http://<APIROOT>/property?orderBy=price_asc
+
     http://<APIROOT>/property?orderBy=price_desc
 
 Sort by the number of people that can be accommodated by the property:
+
     http://<APIROOT>/property?orderBy=accom_asc
 
     http://<APIROOT>/property?orderBy=accom_desc
 
 Sort by number of bedrooms:
+
     http://<APIROOT>/property?orderBy=bedrooms_asc
 
     http://<APIROOT>/property?orderBy=bedrooms_desc
 
 Sort by rating:
+
     http://<APIROOT>/property?orderBy=stars_asc
 
     http://<APIROOT>/property?orderBy=stars_desc

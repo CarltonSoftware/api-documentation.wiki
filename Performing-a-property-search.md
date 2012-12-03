@@ -1,12 +1,12 @@
 This page explains how you can use the API to perform searches for properties.
 
-#### /property ####
-Lists all properties.
+# Basics #
+All property searches are done via the 'property' endpoint
+    http://<API-URL>/property
 
-The API should output results of all properties in the API along with
+Without any parameters, the API will output a paginated list of all properties in the API along with
 information about the search that was performed. This includes the following
 keys:
-
 * totalResults
 * pageSize
 * page
@@ -16,11 +16,10 @@ keys:
 * orderBy
 * results
 
-Most of these are self-explanatory. The results key contains all the
-properties returned. See 3.2 for information about properties.
+Most of these are self-explanatory. The results key contains an array of all the
+properties returned.
 
-
-##### Filtering results #####
+# Filtering results #
 It is possible to filter the results by a large number of attributes relating
 to properties. This is done by passing in a list of one or more filter
 keys and values as a parameter in the URL. To illustrate, get all properties

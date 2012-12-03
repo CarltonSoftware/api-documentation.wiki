@@ -57,3 +57,11 @@ Note that using this image type can result in distorted images.
 
 ## Smart square
 The smart square image type scales the image so that both the height and width of the image are a specified length.  This image type avoids the distortion issue associated with the 'square' image type by cropping any overlap from the image, before resizing it.
+
+    /image/tocc/500x300/{filename}
+
+Original:
+![Original Image](https://raw.github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-original.jpg)
+
+Resized Image:
+![Resized Image](https://github.com/CarltonSoftware/api-documentation/blob/master/wiki-images/1212-smart-end.jpg)

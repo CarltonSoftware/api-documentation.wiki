@@ -2,7 +2,7 @@ This page explains how you can use the API to perform searches for properties.
 
 # Basics #
 All property searches are done via the 'property' endpoint
-    http://<API-URL>/property
+    http://<APIROOT>/property
 
 Without any parameters, the API will output a paginated list of all properties in the API along with
 information about the search that was performed. This includes the following
@@ -24,10 +24,9 @@ It is possible to filter the results by a large number of attributes relating
 to properties. This is done by passing in a list of one or more filter
 keys and values as a parameter in the URL. To illustrate, get all properties
 that allow pets:
-
     APIROOT/property?filter=pets=true
 
-**Boolean filters**
+## Boolean filters
 
 Attributes which are core to the property object will use true and false
 as values as seen in the example above, however, other less used attributes
@@ -35,13 +34,13 @@ will use Y and N as values. This is an implementation inconsistency which
 should be fixed in the future. See 3.1.2 for a full list of filter keys and
 values.
 
-**Numeric filters**
+## Numeric filters
 
 Filter values can be slightly different when dealing with numeric attributes,
 such as bedrooms. For example, we might want to search for properties with
 four or more bedrooms. To accomplish this we use the greater-than sign:
 
-    APIROOT/property?filter=bedrooms=>4
+    http://<APIROOT>/property?filter=bedrooms=>4
 
 This can be done usin the less-than sign as well to search for less than four
 bedroom properties and also with only the equal sign to search for properties
@@ -52,7 +51,7 @@ with exactly four bedrooms.
 String filters are quite straightforward in the sense that the format is just
 key=value. To illustrate we search for a property by property reference:
 
-    APIROOT/property?filter=reference=AW201
+    http://<APIROOT>/property?filter=reference=AW201
 
 **Multiple filters**
 
@@ -61,7 +60,7 @@ There is no limit as to how many filters can be used, however, URLs cannot
 exceed 2000 characters. To illustrate this we search for properties that
 allow pets and have four or more bedrooms:
 
-    APIROOT/property?filter=pets=true:bedrooms=>4
+    http://<APIROOT>/property?filter=pets=true:bedrooms=>4
 
 
 ##### Filter Keys and Values #####
@@ -77,19 +76,19 @@ true/false or Y/N.
 
 Whether pets are allowed or not:
 
-    APIROOT/property?filter=pets=true
+    http://<APIROOT>/property?filter=pets=true
 
 Whether the property is promoted (featured) or not:
 
-    APIROOT/property?filter=promote=true
+    http://<APIROOT>/property?filter=promote=true
 
 Whether smoking is allowed or not:
 
-    APIROOT/property?filter=smoking=Y
+    http://<APIROOT>/property?filter=smoking=Y
 
 Whether properties have a special offer or not:
 
-    APIROOT/property?filter=specialOffer=Y
+    http://<APIROOT>/property?filter=specialOffer=Y
 
 **List of numeric filters**
 
@@ -98,15 +97,15 @@ filters described in 3.1.1 apply to these.
 
 The number of people that the property accommodates:
 
-    APIROOT/property?filter=accommodates=1
+    http://<APIROOT>/property?filter=accommodates=1
 
 The number of bedrooms in the property:
 
-    APIROOT/property?filter=bedrooms=1
+    http://<APIROOT>/property?filter=bedrooms=1
 
 The rating on the property:
 
-    APIROOT/property?filter=rating=1
+    http://<APIROOT>/property?filter=rating=1
 
 **List of string filters**
 
@@ -115,19 +114,19 @@ filters described in 3.1.1 apply to these.
 
 The area the property is in, by the area code:
 
-    APIROOT/property?filter=area=EDR
+    http://<APIROOT>/property?filter=area=EDR
 
 The location the property is in, by the location code:
 
-    APIROOT/property?filter=area=HON
+    http://<APIROOT>/property?filter=area=HON
 
 The property reference:
 
-    APIROOT/property?filter=reference=AW201
+    http://<APIROOT>/property?filter=reference=AW201
 
 The property name. This filter uses LIKE so partial matches are returned:
 
-    APIROOT/property?filter=name=Mouse Cott
+    http://<APIROOT>/property?filter=name=Mouse Cott
 
 **Availability filters**
 
@@ -141,8 +140,8 @@ in the format YYYY-MM-DD.
 To illustrate this we search for properties which are available for 7 days
 following 5th October 2012:
 
-    APIROOT/property?filter=fromDate=2012-10-05
-    APIROOT/property?filter=fromDate=2012-10-05:nights=7:toDate=2012-10-12
+    http://<APIROOT>/property?filter=fromDate=2012-10-05
+    http://<APIROOT>/property?filter=fromDate=2012-10-05:nights=7:toDate=2012-10-12
 
 These two queries should return the same results as they are identical.
 
@@ -152,7 +151,7 @@ dates is greater than the amount of nights specified. To illustrate this we
 filter by properties available for three days between 5th October 2012 and
 25th October 2012.
 
-    APIROOT/property?filter=fromDate=2012-10-05:nights=3:toDate=2012-10-25
+    http://<APIROOT>/property?filter=fromDate=2012-10-05:nights=3:toDate=2012-10-25
 
 **Polygon filter (map draw)**
 
@@ -163,7 +162,7 @@ coordinates provided must be at least six (three pairs) since a polygon has
 to have at least three corners. To illustrate we show an example of a polygon
 with six coordinates (three pairs, three corners):
 
-    APIROOT/property?filter=polygon=52.666,1.280,52.597,1.230,52.625,1.451
+    http://<APIROOT>/property?filter=polygon=52.666,1.280,52.597,1.230,52.625,1.451
 
 This will return all properties within that polygon on a world map.
 
@@ -180,11 +179,11 @@ parameter defaults to 10 although this might be configurable in the future.
 
 To illustrate this we create a request asking for page three of the API:
 
-    APIROOT/property?page=3
+    http://<APIROOT>/property?page=3
 
 And with 20 properties per page:
 
-    APIROOT/property?page=3&pageSize=20
+    http://<APIROOT>/property?page=3&pageSize=20
 
 There is no limit on the page size but larger page sizes may take seconds to
 generate.
@@ -195,20 +194,20 @@ It is possible to sort the properties returned by the API by a number of
 attributes, see 3.1.5 for a list. One of the most commonly used sorting
 methods is by price:
 
-    APIROOT/property?orderBy=price
+    http://<APIROOT>/property?orderBy=price
 
 This will order the properties by their minimum price in ascending order. By
 default sorting will be ascending. It is possible to specify whether the
 results are sorted in ascending or descending order by appending _asc or _desc
 to the value:
 
-    APIROOT/property?orderBy=price_asc
-    APIROOT/property?orderBy=price_desc
+    http://<APIROOT>/property?orderBy=price_asc
+    http://<APIROOT>/property?orderBy=price_desc
 
 It is also possible to sort by multiple attributes by separating them with a
 colon:
 
-    APIROOT/property?orderBy=price_asc:bedrooms_desc
+    http://<APIROOT>/property?orderBy=price_asc:bedrooms_desc
 
 The sorting values will be used in the order they are specified, in the
 example above it would sort by price and then by bedrooms. There is no limit
@@ -222,35 +221,35 @@ main ones:
 
 Sort by price:
 
-    APIROOT/property?orderBy=price_asc
-    APIROOT/property?orderBy=price_desc
+    http://<APIROOT>/property?orderBy=price_asc
+    http://<APIROOT>/property?orderBy=price_desc
 
 Sort by the number of people that can be accommodated by the property:
 
-    APIROOT/property?orderBy=accom_asc
-    APIROOT/property?orderBy=accom_desc
+    http://<APIROOT>/property?orderBy=accom_asc
+    http://<APIROOT>/property?orderBy=accom_desc
 
 Sort by number of bedrooms:
 
-    APIROOT/property?orderBy=bedrooms_asc
-    APIROOT/property?orderBy=bedrooms_desc
+    http://<APIROOT>/property?orderBy=bedrooms_asc
+    http://<APIROOT>/property?orderBy=bedrooms_desc
 
 Sort by rating:
 
-    APIROOT/property?orderBy=stars_asc
-    APIROOT/property?orderBy=stars_desc
+    http://<APIROOT>/property?orderBy=stars_asc
+    http://<APIROOT>/property?orderBy=stars_desc
 
 
-##### Search ID #####
+##### Persisting Searches #####
 Every search has an ID assigned to it. If no ID is specified in the URL
 parameter searchId, a new search ID is generated and returned in the body
 of the search results keyed as searchID. To use an existing search ID we must
 set the searchId parameter:
 
-    APIROOT/property?searchId=3
+    http://<APIROOT>/property?searchId=3
 
 The purpose behind this is that search results are randomly sorted without
-overriding any sorting specified by the client. This is to avoid faovuring
+overriding any sorting specified by the client. This is to avoid favouring
 certain properties over others. Each search ID has its own random order of
 properties and this information is stored to allow searching per client to
 persist. Search ID is passed as an URL parameter to allow linking and

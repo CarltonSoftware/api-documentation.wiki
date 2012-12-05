@@ -1,6 +1,6 @@
 A booking enquiry is used to check that the dates of a booking are allowed, and if so, to get details about the price of the booking.
 
-## A valid booking
+## Valid booking enquiry
 ```json
 {
     "id": "mousecott_ss",
@@ -42,7 +42,7 @@ A booking enquiry is used to check that the dates of a booking are allowed, and 
 * amountOustanding - The amount still to be paid on the booking.
 
 ## Invalid booking
-If there was an error taking a payment, an error response will be returned, with a 400 status code.
+If for some reason the booking has not been allowed, an error response will be returned, with a 400 status code.
 ```json
 {
     "errorCode":20010,

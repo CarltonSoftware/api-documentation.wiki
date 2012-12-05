@@ -7,7 +7,7 @@ This page describes the steps you would typically take in order to make a bookin
 * Collect the customers name, address, etc, and PUT to /booking/(id)/customer
 * Collect the details of the party, and PUT to /booking/(id)/party
 * _(optional)_ to add a note to the booking, POST to /booking/(id)/note
-* _(optional)_ to apply a voucher code to the booking, PUT to /booking/(id)/voucher/<vouchercode>
-* _(optional)_ If the customer wants any optional extras, PUT to /booking/(id)/extra/<extracode>
+* _(optional)_ to apply a voucher code to the booking, PUT to /booking/(id)/voucher/(vouchercode)
+* _(optional)_ If the customer wants any optional extras, PUT to /booking/(id)/extra/(extracode)
 * _(optional)_ If you take a payment for the booking, POST to /booking/(id)/payment
 * Finally PUT to /booking/(id)/confirmation - at this stage the booking if finished, and will add it into the customers booking system

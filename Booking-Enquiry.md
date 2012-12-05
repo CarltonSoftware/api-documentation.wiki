@@ -1,6 +1,6 @@
 A booking enquiry is used to check that the dates of a booking are allowed, and if so, to get details about the price of the booking.
 
-**Example Response**
+## A valid booking
 ```json
 {
     "id": "mousecott_ss",
@@ -35,10 +35,19 @@ A booking enquiry is used to check that the dates of a booking are allowed, and 
     }
 }
 ```
-basicPrice - The starting price of the holiday, this is usually what is displayed in the brochure
-extras - A list of any compulsory extras that have automatically been added onto the booking
-totalPrice - The basicPrice plus the sum of the extras
-securityDeposit - The value of the security deposit, if one is applicable
-amountOustanding - The amount still to be paid on the booking.
+* basicPrice - The starting price of the holiday, this is usually what is displayed in the brochure
+* extras - A list of any compulsory extras that have automatically been added onto the booking
+* totalPrice - The basicPrice plus the sum of the extras
+* securityDeposit - The value of the security deposit, if one is applicable
+* amountOustanding - The amount still to be paid on the booking.
+
+## Invalid booking
+If there was an error taking a payment, an error response will be returned, with a 400 status code.
+```json
+{
+    "errorCode":20010,
+    "errorDescription":"The property does not accept pets"
+}
+```
 
 A code example is available [here](https://github.com/CarltonSoftware/api-documentation/blob/master/examples/php-curl/booking-enquiry.php).

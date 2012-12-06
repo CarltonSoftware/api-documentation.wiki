@@ -39,12 +39,12 @@ Note that the 'width' and 'height' fields are ignored
 ## Fixed width
 The fixed width image type scales the image so that the width of the image is a set length.  To return an image that is 400px wide, you would use the following:
 
-    http://<APIROOT>/image/w/400x1/{filename}
+    http://<APIROOT>/image/width/400x1/{filename}
 
 ## Fixed height
 The fixed height image type scales the image so that the height of the image is a set length.  To return an image that is 550px tall, you would use the following:
 
-    http://<APIROOT>/image/w/1x550/{filename}
+    http://<APIROOT>/image/height/1x550/{filename}
 
 Note that the 'width' field is ignored.
 

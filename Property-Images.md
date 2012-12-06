@@ -75,3 +75,6 @@ Original:
 Resized Image:
 
 ![Resized Image](https://raw.github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-smart-end.jpg)
+
+## Caching
+Generated images are cached on the API for a period of time, but we strongly recommend you perform your own caching in order to optimize the user experience for your customers.

@@ -1,5 +1,16 @@
 # Introduction
-The **tabs** API provides a simple way for developers to make use of data contained within a **tabs** system, in a platform and language agnostic way.  This allows developers with no knowledge of the internal workings of tabs to develop websites, iPhone apps, or to provide data to affiliates easily, without having to worry about how prices are calculated, what extras should be added onto a booking, or whether a booking is allowed based on a property's short-break rules.  For more examples see [Example Uses](https://github.com/CarltonSoftware/api-documentation/wiki/Example Uses)
+## What is an API?
+
+An application programming interface (API) is intended to be used as an interface by software components to communicate with each other.  Interacting with the API describes and prescribes the expected behavior of the software while the library is an actual implementation of this set of rules.
+
+When used in the context of web development, an API is typically defined as a set of Hypertext Transfer Protocol (HTTP) request messages, along with a definition of the structure of response messages, which is usually in an Extensible Markup Language (XML) or JavaScript Object Notation (JSON) format. While "Web API" is virtually a synonym for web service, the recent trend (so-called Web 2.0) has been moving away from Simple Object Access Protocol (SOAP) based services towards more direct Representational State Transfer (REST) style communications.
+
+The practice of publishing APIs has allowed web communities to create an open architecture for sharing content and data between communities and applications. In this way, content that is created in one place can be dynamically posted and updated in multiple locations on the web.
+
+## How does this apply to tabs?
+The **tabs** API provides a simple way for developers to make use of data contained within a **tabs** system, in a platform and language agnostic way.  This allows developers with no knowledge of the internal workings of tabs to develop websites, iPhone apps, or to provide data to affiliates easily, without having to worry about how prices are calculated, what extras should be added onto a booking, or whether a booking is allowed based on a property's short-break rules.  
+
+For more examples see [Example Uses](https://github.com/CarltonSoftware/api-documentation/wiki/Example Uses)
 
 # Getting Started
 ## Obtain an API key

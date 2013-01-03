@@ -50,4 +50,6 @@ If for some reason the booking has not been allowed, an error response will be r
 }
 ```
 
+For further information on the error codes which are returned, see the [Error Codes](https://github.com/CarltonSoftware/api-documentation/wiki/Error-Codes) page.
+
 A code example is available [here](https://github.com/CarltonSoftware/api-documentation/blob/master/examples/php-curl/booking-enquiry.php).

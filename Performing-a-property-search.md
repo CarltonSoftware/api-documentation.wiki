@@ -8,6 +8,7 @@ All property searches are done via the 'property' endpoint
 Without any parameters, the API will output a paginated list of all properties in the API along with
 information about the search that was performed. This includes the following
 keys:
+* searchId
 * totalResults
 * pageSize
 * page
@@ -28,11 +29,13 @@ that allow pets:
 
     http://<APIROOT>/property?filter=pets=true
 
+Please bear in mind that at this point if an incorrect filter is used, all properties are returned. This will be fixed in the future.
+
 ## Boolean filters
 Attributes which are core to the property object will use true and false
 as values as seen in the example above, however, other less used attributes
 will use Y and N as values. This is an implementation inconsistency which
-should be fixed in the future. See 3.1.2 for a full list of filter keys and
+should be fixed in the future. See below for a full list of filter keys and
 values.
 
 ## Numeric filters
@@ -67,7 +70,7 @@ they are not always the same between TABS installations.
 
 **List of boolean filters**
 This is a list of all boolean filters in the API. The rules regarding boolean
-filters described in 3.1.1 apply to these. Bear in mind that the values can be
+filters described above apply to these. Bear in mind that the values can be
 true/false or Y/N.
 
 Whether pets are allowed or not:
@@ -80,15 +83,15 @@ Whether the property is promoted (featured) or not:
 
 Whether smoking is allowed or not:
 
-    http://<APIROOT>/property?filter=smoking=Y
+    http://<APIROOT>/property?filter=smoking=true
 
 Whether properties have a special offer or not:
 
-    http://<APIROOT>/property?filter=specialOffer=Y
+    http://<APIROOT>/property?filter=specialOffer=true
 
 **List of numeric filters**
 This is a list of all numeric filters in the API. The rules regarding numeric
-filters described in 3.1.1 apply to these.
+filters described above apply to these.
 
 The number of people that the property accommodates:
 
@@ -104,7 +107,7 @@ The rating on the property:
 
 **List of string filters**
 This is a list of all string filters in the API. The rules regarding string
-filters described in 3.1.1 apply to these.
+filters described above apply to these.
 
 The area the property is in, by the area code:
 
@@ -182,7 +185,7 @@ generate.
 
 ## Sorting Results
 It is possible to sort the properties returned by the API by a number of
-attributes, see 3.1.5 for a list. One of the most commonly used sorting
+attributes, see below for a list. One of the most commonly used sorting
 methods is by price:
 
     http://<APIROOT>/property?orderBy=price
@@ -206,10 +209,7 @@ example above it would sort by price and then by bedrooms. There is no limit
 to the number of values used to sort, however bear in mind that URLs cannot
 exceed 2000 characters.
 
-
-# Sorting Searches
-The API supports sorting by almost any attribute. Here we list some of the
-main ones:
+**Some more examples**
 
 Sort by price:
 

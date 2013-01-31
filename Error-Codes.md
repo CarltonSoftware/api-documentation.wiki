@@ -39,3 +39,4 @@
 - **30002** - The coordinates provided are too few. Must provide > 6 coordinates
 - **30003** - Invalid search ID
 - **30004** - Something went wrong in search. This should follow a message with more information
+- **30005** - Invalid filter used. This refers to the filter key, not the value.

@@ -29,7 +29,7 @@ that allow pets:
 
     http://<APIROOT>/property?filter=pets=true
 
-Please bear in mind that at this point if an incorrect filter is used, all properties are returned. This will be fixed in the future.
+When an invalid filter is used an exception is thrown with error code 30005. This only applies to the name of the filter (the key) but not the value which is not checked.
 
 ## Boolean filters
 Attributes which are core to the property object will use true and false

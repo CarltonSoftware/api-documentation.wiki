@@ -33,7 +33,7 @@
 - **20104** - The voucher code is not active (usage limit reached)
 - **20105** - The voucher code is not valid for this property
 - **20106** - The extra code associated with the voucher code does not exist
-- **20107** - Supplied Promotion has already been applied to the booking
+- **20107** - Supplied Promotion has not been applied to the booking
 
 # Search errors
 - **30001** - The coordinates provided were an odd number but need to be an even number to make points

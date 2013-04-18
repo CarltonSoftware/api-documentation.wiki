@@ -121,7 +121,7 @@ To filter via an attribute:
 
     http://<APIROOT>/property?filter=attr01=Y
 
-**Note: The http://<APIROOT>/ will return a list of available attribute codes and meanings **
+**Note: The http://<APIROOT>/ will return a list of available attribute codes and meanings**
 
 The property reference:
 

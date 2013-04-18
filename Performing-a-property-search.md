@@ -115,7 +115,13 @@ The area the property is in, by the area code:
 
 The location the property is in, by the location code:
 
-    http://<APIROOT>/property?filter=area=HON
+    http://<APIROOT>/property?filter=location=HON
+
+To filter via an attribute:
+
+    http://<APIROOT>/property?filter=attr01=Y
+
+**Note: The http://<APIROOT>/ will return a list of available attribute codes and meanings **
 
 The property reference:
 

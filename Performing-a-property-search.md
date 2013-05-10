@@ -63,6 +63,13 @@ allow pets and have four or more bedrooms:
 
     http://<APIROOT>/property?filter=pets=true:bedrooms=>4
 
+## OR Filters
+It is also possible to filter a property with multiple values per filter. For example:
+
+    http://<APIROOT>/property?filter=area=AREACODE1|AREACODE2
+
+Note, this will only be applied for property data and not attribute data.
+
 ## Filter Keys and Values ##
 Here is a list of filter keys and their possible values. This does not include
 special attributes which are set in TABS as there are too many of them and

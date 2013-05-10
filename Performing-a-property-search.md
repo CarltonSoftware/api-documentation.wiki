@@ -17,7 +17,6 @@ keys:
 * filter
 * orderBy
 * results
-* fields
 
 Most of these are self-explanatory. The results key contains an array of all the
 properties returned.

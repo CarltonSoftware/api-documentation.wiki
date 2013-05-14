@@ -55,6 +55,9 @@ key=value. To illustrate we search for a property by property reference:
 
     http://<APIROOT>/property?filter=reference=AW201
 
+Note, the reference example below can also accept a comma separated list of
+property references to return multiple results.
+
 ## Multiple filters
 It is possible to group multiple filters by breaking them up with a colon.
 There is no limit as to how many filters can be used, however, URLs cannot

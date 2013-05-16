@@ -21,6 +21,7 @@
 - **20011** - The party exceeds the number of people the property can accommodate
 - **20012** - The party must consist of at least 1 adult
 - **20013** - The API was unable to find a price for this holiday (Missing price band in week record).
+- **20014** - The property does not exist in the API
 
 # Booking errors
 - **20050** - The extra code does not exist

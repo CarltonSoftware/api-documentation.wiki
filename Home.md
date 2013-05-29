@@ -39,7 +39,7 @@ So far you will have been sending requests to the mock-server which doesn't requ
 ## Note
 For push and put requests, please note that the provided data must be wrapped in an array with a key of 'data' (this is potentially for future enhancements), for example:
 
-`
+```
 // Call a post end point
 $response = ApiClient::post(
     '/post-endpoint',
@@ -47,4 +47,4 @@ $response = ApiClient::post(
         'data' => json_encode($requestData)
     )
 );
-`
+```

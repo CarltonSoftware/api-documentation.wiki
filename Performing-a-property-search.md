@@ -17,6 +17,7 @@ keys:
 * filter
 * orderBy
 * results
+* shortBreak
 
 Most of these are self-explanatory. The results key contains an array of all the
 properties returned.
@@ -272,3 +273,20 @@ In some instances it will be required to perform full searches of the property p
     http://<APIROOT>/property?pageSize=9999&fields=id:name:propertyRef
 
 This request will return all properties but with only the id, name and property ref in the response data.  By ommitting images, attributes and descriptions makes the request significantly quicker.
+
+# Using the short break filter
+Tabs has a configurable system for controlling short/non changeover day bookings.  This will mean you can restrict when customers can book.  To enable, add the filter 'shortBreak' with the following seven digit code:
+
+    http://<APIROOT>/property?shortBreak=1111111
+
+Each one of the above digits signifies what type of restriction you'd like to enable.  If you wish to disable it, replace the digit 1 with a 0. The following list represents the respective restriction:
+
+1. Short-break is allowed as it spans the entirety of the period
+2. Short-break is allowed as there are no SB restrictions on this week
+3. Short-break is allowed as the holiday is longer than the minimum length
+4. Short-break is allowed as holiday is within 'x' days
+5. Short-break is not allowed as SB's are not allowed at all for this period
+6. Short-break is not allowed as it is shorter than the minimum SB length
+7. Short-break is not allowed as it is not within 'x' days
+
+If you wish to only display properties that are only allowed to be booked within the period you've searched for, then the config option '1111000' would be used.

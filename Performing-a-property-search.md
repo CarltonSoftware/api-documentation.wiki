@@ -48,7 +48,11 @@ four or more bedrooms. To accomplish this we use the greater-than sign:
 
 This can be done usin the less-than sign as well to search for less than four
 bedroom properties and also with only the equal sign to search for properties
-with exactly four bedrooms.
+with exactly four bedrooms.  You can also search between values with the following syntax:
+
+    http://<APIROOT>/property?filter=accommodates=2-4
+
+This would return properties that sleep 2 to 4 people.
 
 ## String filters
 String filters are quite straightforward in the sense that the format is just

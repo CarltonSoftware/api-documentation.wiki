@@ -256,6 +256,12 @@ Sort by rating:
 
     http://<APIROOT>/property?orderBy=stars_desc
 
+Other order by keywords are:
+
+* propref
+* propname
+* town    
+
 # Persisting Searches
 Every search has an ID assigned to it. If no ID is specified in the URL
 parameter searchId, a new search ID is generated and returned in the body

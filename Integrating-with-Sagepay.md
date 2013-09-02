@@ -36,4 +36,4 @@ Once a customer has filled in an submitted the payment form, sagepay will post t
 3. Payment type "deposit-ccc". Deposit payment including a credit card charge.
 4. Payment type "balance-ccc".  Balance/Full payment including credit card charge.
 
-In all instances, the amount specified in the payment endpoint post must match what was specified to the sagepay inframe mechanism.
+In all instances, the amount specified in the [payment endpoint](http://docs.carltonsoftware.apiary.io/#post-%2Fbooking%2Fc70175835bda68846e%2Fpayment) post must match what was specified to the sagepay inframe mechanism.

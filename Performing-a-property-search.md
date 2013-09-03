@@ -76,7 +76,9 @@ It is also possible to filter a property with multiple values per filter. For ex
 
     http://<APIROOT>/property?filter=area=AREACODE1|AREACODE2
 
-Note, this will only be applied for property data and not attribute data.
+Or for attribute data:
+
+    http://<APIROOT>/property?filter=ATTR01=1|2
 
 ## Filter Keys and Values ##
 Here is a list of filter keys and their possible values. This does not include
@@ -170,6 +172,8 @@ filter by properties available for three days between 5th October 2012 and
 25th October 2012:
 
     http://<APIROOT>/property?filter=fromDate=2012-10-05:nights=3:toDate=2012-10-25
+
+When searching with dates, a searchPrice field will be returned in the brands node if it is possible to return a price.  Generally, if the period is less than 21 days or if the number of nights equals the days difference between the start and finish period, a price can be calculated (unless it is not allowed due to short break rules).
 
 ## Polygon filter (map draw)
 The polygon filter is used to filter by the latitude and longitude of

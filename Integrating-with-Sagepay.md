@@ -32,11 +32,13 @@ The second step is to register a transaction with sagepay.  This will involve po
 Once a customer has filled in an submitted the payment form, sagepay will post to the designated callback (with the post parameters specified in page 63 of the documentation).  Providing it is an OK status, these parameters can then be passed into the tabs api and the booking could then be completed.  Note, the amount and payment type fields will determine the type of payment that is added in tabs so developers must take care that they provide the correct data.  There will be four different scenarios:
 
 1 -  Payment type "deposit". Deposit payment, can be determined from the booking data endpoint.
+
 2 -  Payment type "balance". Full payment of the booking.
 
 If the sagePay callback specifies a surcharge the use one of the following - 
 
 3 -  Payment type "deposit-ccc". Deposit payment including a credit card charge.
+
 4 -  Payment type "balance-ccc".  Balance/Full payment including credit card charge.
 
 For 3 and 4 you will also need to add a Credit Card Charge (CCC) extra using the [extra endpoint] (http://docs.carltonsoftware.apiary.io/#put-%2Fbooking%2Fc70175835bda68846e%2Fextra%2FPET)

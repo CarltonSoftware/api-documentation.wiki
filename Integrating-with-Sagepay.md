@@ -3,7 +3,7 @@
 Before starting to integrate a website with sagepay, there are some important steps to complete first.
 
 1. Read documentation that is specified in the doc block of the helper class most notably:
-http://www.sagepay.com/sites/default/files/pdf/user_guides/sagepayserverprotocolandintegrationguidelines_0.pdf
+http://www.sagepay.com/sites/default/files/pdf/user_guides/new_sagepayserverprotocolandintegrationguidelinesv3_0.pdf
 
 2. Ensure that your have a valid sagepay account and have configured it to allow eCommerce transactions.
 
@@ -25,15 +25,19 @@ Once the booking is ready to take a payment (Note, the booking **should not** be
 
 ### Create a transaction
 
-The second step is to register a transaction with sagepay.  This will involve posting data specified in the sagepay documentation (page 41).  If a valid sagepay response is returned, an iframe url will be returned that can be used to display a payment form on a website.
+The second step is to register a transaction with sagepay.  This will involve posting data specified in the sagepay documentation (page 39). To specify a Credit Card Charge you must add SurchargeXML (see page 46).  If a valid sagepay response is returned, an iframe url will be returned that can be used to display a payment form on a website.
 
 ### Performing the callback.
 
-Once a customer has filled in an submitted the payment form, sagepay will post to the designated callback (with the post parameters specified in page 48 of the documentation).  Providing it is an Ok status, these parameters can then be passed into the tabs api and the booking could then be completed.  Note, the amount and payment type fields will determine the type of payment that is added in tabs so developers must take care that they provide the correct data.  There will be four different scenarios:
+Once a customer has filled in an submitted the payment form, sagepay will post to the designated callback (with the post parameters specified in page 63 of the documentation).  Providing it is an OK status, these parameters can then be passed into the tabs api and the booking could then be completed.  Note, the amount and payment type fields will determine the type of payment that is added in tabs so developers must take care that they provide the correct data.  There will be four different scenarios:
 
 1. Payment type "deposit". Deposit payment, can be determined from the booking data endpoint.
 2. Payment type "balance". Full payment of the booking.
+
+If the sagePay callback specifies a surcharge the use one of the following - 
 3. Payment type "deposit-ccc". Deposit payment including a credit card charge.
 4. Payment type "balance-ccc".  Balance/Full payment including credit card charge.
+
+For 3 and 4 you will also need to add a Credit Card Charge (CCC) extra using the [extra endpoint] (http://docs.carltonsoftware.apiary.io/#put-%2Fbooking%2Fc70175835bda68846e%2Fextra%2FPET)
 
 In all instances, the amount specified in the [payment endpoint](http://docs.carltonsoftware.apiary.io/#post-%2Fbooking%2Fc70175835bda68846e%2Fpayment) post must match what was specified to the sagepay inframe mechanism.

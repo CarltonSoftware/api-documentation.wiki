@@ -1,6 +1,6 @@
 /booking POST
 
-Required fields
+`Required fields
 propertyRef (string 1-6)
 brandCode (string 2)
 fromDate (date)
@@ -8,7 +8,7 @@ toDate (date)
 adults (int)
 children (int)
 infants (int)
-pets (int)
+pets (int)`
 
 /bookings/{id}/party PUT
 

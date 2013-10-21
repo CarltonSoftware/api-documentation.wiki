@@ -1,16 +1,17 @@
-/booking POST
+### /booking POST
 
-`Required fields`
-`propertyRef (string 1-6)`
+`Required fields
+
+propertyRef (string 1-6)
 brandCode (string 2)
 fromDate (date)
 toDate (date)
 adults (int)
 children (int)
 infants (int)
-`pets (int)`
+pets (int)`
 
-/bookings/{id}/party PUT
+### /bookings/{id}/party PUT
 
 Required fields
 title (string 2-10)

@@ -24,9 +24,9 @@ type (string 5-6)
 
 **Required fields**  
 name -  
-     title (string 2-10)  
-     firstName (string 0-30)  
-     surname (string 0-30)  
+	title (string 2-10)  
+	firstName (string 0-30)  
+	surname (string 0-30)  
 address -  
         addr1 (string 1-30)  
 	addr2 (string 1-30)  

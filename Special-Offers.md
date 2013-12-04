@@ -14,3 +14,37 @@ http://<APIROOT>/property?filter=specialOffer=true&accommodates=2
 ```
 
 More examples are available on the [Performing-a-property-search](https://github.com/CarltonSoftware/api-documentation/wiki/Performing-a-property-search) page
+
+## Getting a list of special offers associated with a given property
+Details of any special offers are included in the JSON returned from both /property and /property/<ref> endpoints.  eg.
+
+```
+"specialOffers": [
+    {
+        "propref": "mousecott",
+        "fromDate": "2012-06-09",
+        "toDate": "2012-07-14",
+        "description": "10% discount for full week stays between 9 June and 14 July 2012",
+        "type": "%",
+        "amount": 10
+    },
+    {
+        "propref": "mousecott",
+        "fromDate": "2012-07-14",
+        "toDate": "2012-07-21",
+        "description": "50% discount for full week stays between 14 July 2012 and 21 July 2012",
+        "type": "%",
+        "amount": 50
+    }
+]
+```
+
+### Special Offer Types
+* % - This discount removes the specified percentage from the basic holiday price
+* £ - This discount removes the specified amount from the basic holiday price
+* S - This discount will offer a week holiday for the same price as a short break (3 nights)
+* P - This discount sets the basic holiday price to the specified amount
+* B - This discount will treat the current week as a different price band
+
+## Getting a price with a special offer applied
+All prices returned when you create either a booking-enquiry or booking will automatically have the special offer applied to the basicPrice field, so you don't need to do any calculation yourself.

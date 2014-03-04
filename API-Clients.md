@@ -10,8 +10,7 @@ $client = new ApiClient(APIURL, '', APIKEY, APISECRET);
 $url = sprintf('/property/%s_%s', $propRef, $brandCode);
 $res = $client->get($url);
 $property = $res->response;
-    print $property->name;
-} catch(Exception $e) {}
+print $property->name;
 ```
 
 ### Use our full API Client ###
@@ -23,4 +22,4 @@ echo $property->getName();
 This is a paid for product, if you're interested please get in touch with us so we can advise you on pricing.
 
 ### Develop your own API client ###
-If you're not developing in PHP, or have chosen not to use either of the API clients we supply you will need to develop your own client.
+If you're not developing in PHP (or have chosen not to use either of the API clients we supply) you will need to develop your own client.  Before you do though, you may want to ask on our developer forum to see if anyone else has written an API client in your language of choice, who may wish to exchange their work.

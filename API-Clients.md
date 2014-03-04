@@ -7,10 +7,18 @@ Our light-weight API client can be downloaded from https://github.com/CarltonSof
 ```php
 // new curl request
 $client = new ApiClient(APIURL, '', APIKEY, APISECRET);
-try {
-	$res = $client->get('/property', array('fields' => 'id', 'pageSize' => '9999'));
-	$properties = $res->response;
-
-	var_dump($properties);
+$res = $client->get('/property', array('fields' => 'id', 'pageSize' => '9999'));
+$property = $res->response;
+print $property->name;
 } catch(Exception $e) {}
 ```
+
+### API Client (full) ###
+In addition to our lite API client, we also offer a full version.  Rather than making GET/POST/PUT requests from within your code, all of the API functions are available through native PHP objects.
+```php
+$property = tabs\api\property\Property::getProperty($propRef, $brandCode);
+echo $property->getName();
+```
+
+### Your own API client ###
+If you're not developing in PHP, or have chosen not to use either of the API clients we supply you will need to develop your own client.

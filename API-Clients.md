@@ -9,7 +9,7 @@ Our light-weight API client can be downloaded from https://github.com/CarltonSof
 $client = new ApiClient(APIURL, '', APIKEY, APISECRET);
 $res = $client->get('/property', array('fields' => 'id', 'pageSize' => '9999'));
 $property = $res->response;
-print $property->name;
+    print $property->name;
 } catch(Exception $e) {}
 ```
 

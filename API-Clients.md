@@ -1,8 +1,8 @@
 Once you've familiarised yourself with the API documentation you'll want to start writing some code to communicate with the API.  Being a RESTful api, you're able to write in any language that is capable of making HTTP requests and can interpret JSON.
 
-We strongly recommend that you make use of an API client within your code, in order to simplify the integration process.  You can choose to develop your own API client, or use one of the two that we've already developed.
+We strongly recommend that you make use of an API client within your code, in order to simplify the integration process.  A list of your options are available below.
 
-### API Client (lite) ###
+### Use our lite API Client ###
 Our light-weight API client can be downloaded from https://github.com/CarltonSoftware/api-documentation/blob/master/examples/php-curl/helpers/ApiClient.class.php.  The lightweight API client allows a developer to make simple GET/POST/PUT requests to the API, with all of the complicated authentication and headers being handled automatically.
 ```php
 // new curl request
@@ -14,12 +14,13 @@ $property = $res->response;
 } catch(Exception $e) {}
 ```
 
-### API Client (full) ###
-In addition to our lite API client, we also offer a full version.  Rather than making GET/POST/PUT requests from within your code, all of the API functions are available through native PHP objects.
+### Use our full API Client ###
+In addition to our lite API client, we also offer a full version.  Rather than making GET/POST/PUT requests from within your code, all of the API functions are available through PHP objects.
 ```php
 $property = tabs\api\property\Property::getProperty($propRef, $brandCode);
 echo $property->getName();
 ```
+This is a paid for product, if you're interested please get in touch with us so we can advise you on pricing.
 
-### Your own API client ###
+### Develop your own API client ###
 If you're not developing in PHP, or have chosen not to use either of the API clients we supply you will need to develop your own client.

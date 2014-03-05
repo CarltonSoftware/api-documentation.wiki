@@ -3,7 +3,7 @@
 Before starting to integrate a website with sagepay, there are some important steps to complete first.
 
 1. Read documentation that is specified in the doc block of the helper class most notably:
-http://www.sagepay.com/sites/default/files/pdf/user_guides/new_sagepayserverprotocolandintegrationguidelinesv3_0.pdf
+http://http://www.sagepay.co.uk/support/online-payments
 
 2. Ensure that your have a valid sagepay account and have configured it to allow eCommerce transactions.
 
@@ -25,7 +25,7 @@ Once the booking is ready to take a payment (Note, the booking **should not** be
 
 ### Create a transaction
 
-The second step is to register a transaction with sagepay.  This will involve posting data specified in the sagepay documentation (page 39). To specify a Credit Card Charge you must add SurchargeXML (see page 46).  If a valid sagepay response is returned, an iframe url will be returned that can be used to display a payment form on a website.
+The second step is to register a transaction with sagepay.  This will involve posting data specified in the sagepay documentation. To specify a Credit Card Charge you must add SurchargeXML.  If a valid sagepay response is returned, an iframe url will be returned that can be used to display a payment form on a website.
 
 ### Performing the callback.
 

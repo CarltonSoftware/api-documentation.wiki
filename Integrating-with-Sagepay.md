@@ -3,7 +3,7 @@
 Before starting to integrate a website with sagepay, there are some important steps to complete first.
 
 1. Read documentation that is specified in the doc block of the helper class most notably:
-http://http://www.sagepay.co.uk/support/online-payments
+http://www.sagepay.co.uk/support/online-payments
 
 2. Ensure that your have a valid sagepay account and have configured it to allow eCommerce transactions.
 

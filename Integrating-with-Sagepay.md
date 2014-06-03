@@ -43,4 +43,4 @@ If the sagePay callback specifies a surcharge the use one of the following -
 
 For 3 and 4 you will also need to add a Credit Card Charge (CCC) extra using the [extra endpoint] (http://docs.carltonsoftware.apiary.io/#put-%2Fbooking%2Fc70175835bda68846e%2Fextra%2FPET)
 
-In all instances, the amount specified in the [payment endpoint](http://docs.carltonsoftware.apiary.io/#post-%2Fbooking%2Fc70175835bda68846e%2Fpayment) post must match what was specified to the sagepay inframe mechanism.
+In all instances, the amount specified in the [payment endpoint](http://docs.carltonsoftware.apiary.io/#post-%2Fbooking%2Fc70175835bda68846e%2Fpayment) post must match the total amount of the transaction (including any surcharges that may have been applied).

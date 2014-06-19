@@ -3,10 +3,10 @@ Once you've familiarised yourself with the API documentation you'll want to star
 We strongly recommend that you make use of an API client within your code, in order to simplify the integration process.  A list of your options are available below.
 
 ### Use our lite API Client ###
-Our light-weight API client can be downloaded from https://github.com/CarltonSoftware/api-documentation/blob/master/examples/php-curl/helpers/ApiClient.class.php.  The lightweight API client allows a developer to make simple GET/POST/PUT requests to the API, with all of the complicated authentication and headers being handled automatically.
+Our light-weight API client can be downloaded from https://github.com/CarltonSoftware/api-documentation/blob/master/examples/php-curl/helpers/src/tabs/api/client/ApiClient.php.  The lightweight API client allows a developer to make simple GET/POST/PUT requests to the API, with all of the complicated authentication and headers being handled automatically.
 ```php
 // new curl request
-$client = new ApiClient(APIURL, '', APIKEY, APISECRET);
+$client = \tabs\api\client\ApiClient::factory(APIURL, APIKEY, APISECRET);
 $url = sprintf('/property/%s_%s', $propRef, $brandCode);
 $res = $client->get($url);
 $property = $res->response;
@@ -16,7 +16,7 @@ print $property->name;
 ### Use our full API Client ###
 In addition to our lite API client, we also offer a full version.  Rather than making GET/POST/PUT requests from within your code, all of the API functions are available through PHP objects.
 ```php
-$property = tabs\api\property\Property::getProperty($propRef, $brandCode);
+$property = \tabs\api\property\Property::getProperty($propRef, $brandCode);
 echo $property->getName();
 ```
 This is a paid for product, if you're interested please get in touch with us so we can advise you on pricing.

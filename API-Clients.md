@@ -21,5 +21,8 @@ echo $property->getName();
 ```
 This is a paid for product, if you're interested please get in touch with us so we can advise you on pricing.
 
+### Using a third party api client ###
+You can also access the tabs api via a third party api client such as [guzzle](http://guzzle.readthedocs.org/).  We have developed a plugin for guzzle (via its subscriber interface) which handles the authentication needed to access tabs api data.  For a working example, see here: https://github.com/CarltonSoftware/api-documentation/tree/master/examples/guzzle.
+
 ### Develop your own API client ###
 If you're not developing in PHP (or have chosen not to use either of the API clients we supply) you will need to develop your own client.  Before you do though, you may want to ask on our developer forum to see if anyone else has written an API client in your language of choice, who may wish to exchange their work.

@@ -79,7 +79,7 @@ Once you have confirmed your subscription you will start to receive notification
 * PriceUpdate        (updatedid = propref)
 * PropertyDelete     (updatedid = propref)
 * PropertyInsert     (updatedid = propref)
-* PropertyUpdate     (updatedid = propref)
+* PropertyUpdate     (updatedid = propref) This includes updates to availability.
 * SourcecodeDelete   (updatedid = sourcecode)
 * SourcecodeInsert   (updatedid = sourcecode)
 * SourcecodeUpdate   (updatedid = sourcecode)

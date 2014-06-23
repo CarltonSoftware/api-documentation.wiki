@@ -87,5 +87,5 @@ Once you have confirmed your subscription you will start to receive notification
 * SpecialPriceInsert (updatedid = propref)
 * SpecialPriceUpdate (updatedid = propref)
 
-== Securing Webhooks
+### Securing Webhooks
 Keep in mind that your endpoint is going to be wide-open on the internet, and you might not want others to be able to submit random data to your systems. At this time, aside from trying to keep the URL private, our best suggestion is to simply include a secret key in the URL your provide and check that GET parameter in your scripts.

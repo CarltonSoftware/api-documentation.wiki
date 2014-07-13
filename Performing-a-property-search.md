@@ -32,6 +32,7 @@ that allow pets:
 
 When an invalid filter is used an exception is thrown with error code 30005. This only applies to the name of the filter (the key) but not the value which is not checked.
 
+## What filters can be used?
 For a full list of available filters, simply request the root of the api (`GET /`) and look for the 
 /->constants->searchTerms array.  This is a static list of all of the available filters which can be used in the api.
 

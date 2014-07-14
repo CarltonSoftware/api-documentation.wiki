@@ -8,7 +8,7 @@ Tabs has three different types of extras at its core.  _Inclusive_, _compulsory_
 The OPTIONS /booking/{bookingId}/extra endpoint presents all of the extras (and their prices) available to the booking that has just been created.  This means that any PUT /booking/{bookingId}/extra/{extracode} request made will return an ok response.
 
 ### Restricting the customer choice
-Some agencies may not want all extras available to the customer, or indeed, they may want to control how may of these extras can be booked at one time.  There isn't any standard configuration in tabs for this, so we would recommend creating a mapping from an attribute to extra.  This way the agency has a degree of control over the extra's available. Consider these cases:
+Some agencies may not want all extras available to the customer, or indeed, they may want to control how many of these extras can be booked at one time.  There isn't any standard configuration in tabs for this, so we would recommend creating a mapping from an attribute to extra.  This way the agency has a degree of control over the extra's available. Consider these cases:
 
 #### Case 1
 The Agency wants Cot, High chair, Travel cot and Stair gate available for properties which have them available for hire.  To do this, it would be recommended to create four boolean attributes in tabs, each one representing the item available.  If any of these are ticked, you can show that option as bookable within your booking process.

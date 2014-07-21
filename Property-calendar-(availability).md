@@ -11,7 +11,7 @@ This endpoint has date objects which can have three fields:
  * `availabilityCode`
  * `changeoverDay`
 
-`available` and `changeoverDay` are selfexplanatory, however the availabilityCode` is not. See next section for more information.
+`available` and `changeoverDay` are self explanatory, however the availabilityCode` is not. See next section for more information.
 
 ### Availability codes
 * B = Booked by a customer - fully paid
@@ -23,4 +23,5 @@ This endpoint has date objects which can have three fields:
 * D = Customer Booking - deposit paid
 * H = Period has been temporarily held
 * W = Customer web booking
+* K = Cancelled booking.  Period is available.
 * _ = Period is available

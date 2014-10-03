@@ -14,14 +14,16 @@ This endpoint has date objects which can have three fields:
 `available` and `changeoverDay` are self explanatory, however the availabilityCode` is not. See next section for more information.
 
 ### Availability codes
-* B = Booked by a customer - fully paid
-* O = Owner Booking
-* F = Booked by customer - Long term Booking
-* S = Short break booked by customer - fully paid
-* P = Provisional booking by customer - no payment
-* Q = Provisional short break by customer - no payment
-* D = Customer Booking - deposit paid
-* H = Period has been temporarily held
-* W = Customer web booking
-* K = Cancelled booking.  Period is available.
-* _ = Period is available
+* B  = Booked by a customer - fully paid
+* O  = Owner Booking
+* F  = Booked by customer - Long term Booking
+* S  = Short break booked by customer - fully paid
+* P  = Provisional booking by customer - no payment
+* Q  = Provisional short break by customer - no payment
+* D  = Customer Booking - deposit paid
+* H  = Period has been temporarily held
+* W  = Customer web booking
+* K  = Cancelled booking.  Period is available.
+* _  = Period is available
+* A  = Cancelled provisional booking 
+* AC = Cancelled confirmed booking 

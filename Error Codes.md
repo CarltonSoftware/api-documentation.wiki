@@ -6,6 +6,7 @@
 - **10001** - No JSON was provided or the data provided was not valid JSON
 - **10002** - The JSON was provided and was valid but did not contain all the required fields
 - **10003** - The JSON was provided but contained values that were not allowed
+See [here](https://github.com/CarltonSoftware/api-documentation/wiki#note) for more information on these errors.
 
 # Booking enquiry errors
 - **20001** - The requested dates for the booking are in the past

@@ -180,9 +180,9 @@ filter by properties available for three days between 5th October 2012 and
 When searching with dates, a searchPrice field will be returned in the brands node if it is possible to return a price.  Generally, if the period is less than 21 days or if the number of nights equals the days difference between the start and finish period, a price can be calculated (unless it is not allowed due to short break rules).
 
 ### Fuzzy Searching
-By default the api will add fuzzy searching into a date search. This means that for any Saturday search, it will also pull in other properties with a different changeover day to maximise the search results. For example; If a search is done for next saturday, the search will also bring in properties which changeover on the preceding Friday or the following Sunday providing they have availability for their respective period.
+By default the api will add fuzzy searching into a date search. This means that for any Saturday search, it will also pull in other properties with a different changeover day to maximise the yield of search results. For example; If a search is done for next saturday, the search will also bring in properties which changeover on the preceding Friday or the following Sunday providing they have availability for their respective period.
 
-You may alter this behavior with a different fuzzy search if this behaviour is not required.  You can provide an additional integer parameter 'plusMinus' which will provide additional flexibility to your search. For example:
+If this behaviour is now desired, you may alter this with a different fuzzy search.  You can provide an additional integer parameter 'plusMinus' which will provide additional flexibility to your search. For example:
 
     http://<APIROOT>/property?filter=fromDate=2012-10-05:nights=7:plusMinus=3
 
@@ -192,7 +192,7 @@ Alternatively:
 
     http://<APIROOT>/property?filter=fromDate=2013-07-20:nights=3:plusMinus=0
 
-This would search for properties available for 3 nights starting on and only on the 20th July 2013. More of an absolute availability search.
+This would search for properties available for 3 nights starting on and only on the 20th July 2013. More of an absolute availability search.  Generally, we would only recommend using a 0 - 3 day range (that is the range used by **tabs**), larger ranges can be used if needed.
 
 One thing to note is that this search is ignoring **tabs** shortbreak rules to maximise the yield of the search results (this is opposite to the behavior in tabs).  If you wish to have the same availability to **tabs**, you must pass the 'shortBreakCheck' parameter as 'true'. For example:
 

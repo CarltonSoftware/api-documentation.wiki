@@ -25,7 +25,7 @@ type (string 5-6)
 **Required fields**  
 name -  
 	title (string 2-10)  
-	firstName (string 0-30)  
+	firstName (string 0-30)  (should be initials only)
 	surname (string 0-30)  
 address -  
         addr1 (string 1-30)  
@@ -107,7 +107,7 @@ brandCode (string 2)
 customer -  
     name -  
          title (string 2-10)  
-         firstName (string 0-30)  
+         firstName (string 0-30)   (should be initials only)
          surname (string 0-30)  
     address -  
             addr1 (string 1-30)  
@@ -132,7 +132,7 @@ brandCode (string 2)
 owner -  
       name -  
            title (string 2-10)  
-           firstName (string 0-30)  
+           firstName (string 0-30)   (should be initials only)
            surname (string 0-30)  
       address -  
               addr1 (string 1-30)  

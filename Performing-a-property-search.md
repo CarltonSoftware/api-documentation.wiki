@@ -36,14 +36,14 @@ When an invalid filter is used an exception is thrown with error code 30005. Thi
 For a full list of available filters, simply request the root of the api (`GET /`) and look for the 
 /->constants->searchTerms array.  This is a static list of all of the available filters which can be used in the api.
 
-## Boolean filters
+### Boolean filters
 Attributes which are core to the property object will use true and false
 as values as seen in the example above, however, other less used attributes
 will use Y and N as values. This is an implementation inconsistency which
 should be fixed in the future. See below for a full list of filter keys and
 values.
 
-## Numeric filters
+### Numeric filters
 Filter values can be slightly different when dealing with numeric attributes,
 such as bedrooms. For example, we might want to search for properties with
 four or more bedrooms. To accomplish this we use the greater-than sign:
@@ -58,7 +58,7 @@ with exactly four bedrooms.  You can also search between values with the followi
 
 This would return properties that sleep 2 to 4 people.
 
-## String filters
+### String filters
 String filters are quite straightforward in the sense that the format is just
 key=value. To illustrate we search for a property by property reference:
 
@@ -67,7 +67,7 @@ key=value. To illustrate we search for a property by property reference:
 Note, the reference example below can also accept a comma separated list of
 property references to return multiple results.
 
-## Multiple filters
+### Multiple filters
 It is possible to group multiple filters by breaking them up with a colon.
 There is no limit as to how many filters can be used, however, URLs cannot
 exceed 2000 characters. To illustrate this we search for properties that
@@ -75,7 +75,7 @@ allow pets and have four or more bedrooms:
 
     http://<APIROOT>/property?filter=pets=true:bedrooms=>4
 
-## OR Filters
+### OR Filters
 It is also possible to filter a property with multiple values per filter. For example:
 
     http://<APIROOT>/property?filter=area=AREACODE1|AREACODE2
@@ -84,7 +84,7 @@ Or for attribute data:
 
     http://<APIROOT>/property?filter=ATTR01=1|2
 
-## Filter Keys and Values ##
+### Filter Keys and Values ##
 Here is a list of filter keys and their possible values. This does not include
 special attributes which are set in TABS as there are too many of them and
 they are not always the same between TABS installations.
@@ -152,7 +152,7 @@ The property name. This filter uses LIKE so partial matches are returned:
 
     http://<APIROOT>/property?filter=name=Mouse Cott
 
-## Availability filters
+### Availability filters
 One of the main filtering features is by property availability. To filter by
 availability a from date must be provided along with an optional number of
 nights and a to date. If no numer of nights is specified it will default to
@@ -200,7 +200,7 @@ One thing to note is that this search is ignoring **tabs** shortbreak rules to m
 
 This would perform the previous search but also exclude properties who do not accept a short break in the   period specified.
 
-## Polygon filter (map draw)
+### Polygon filter (map draw)
 The polygon filter is used to filter by the latitude and longitude of
 properties within a polygon that a user has drawn on a map. This filter uses
 the key polygon and takes in a comma separated list of coordinates. The
@@ -212,7 +212,7 @@ with six coordinates (three pairs, three corners):
 
 This will return all properties within that polygon on a world map.
 
-# Pagination
+## Pagination
 Paginating search results is supported on the API level. This allows for
 faster searches as not all results need to be gathered at once. The API
 has a parameter called **page** which can be assigned a numeric value to
@@ -233,7 +233,7 @@ And with 20 properties per page:
 There is no limit on the page size but larger page sizes may take seconds to
 generate.
 
-## Sorting Results
+### Sorting Results
 It is possible to sort the properties returned by the API by a number of
 attributes, see below for a list. One of the most commonly used sorting
 methods is by price:
@@ -291,7 +291,7 @@ Other order by keywords are:
 * propname
 * town    
 
-# Persisting Searches
+## Persisting Searches
 Every search has an ID assigned to it. If no ID is specified in the URL
 parameter searchId, a new search ID is generated and returned in the body
 of the search results keyed as searchID. To use an existing search ID we must
@@ -306,14 +306,14 @@ properties and this information is stored to allow searching per client to
 persist. Search ID is passed as an URL parameter to allow linking and
 bookmarking of the results without modifying the order of results.
 
-# Optimising Searches
+## Optimising Searches
 In some instances it will be required to perform full searches of the property portfolio and return all of the results found (if perhaps an index is required into a third party piece of software).  Returning all of the property data in one request will be costly and will take time to do.  To speed this request up, a field parameter can be added to the request that can be configured to only return the fields that are required.  For example:
 
     http://<APIROOT>/property?pageSize=9999&fields=id:name:propertyRef
 
 This request will return all properties but with only the id, name and property ref in the response data.  By ommitting images, attributes and descriptions makes the request significantly quicker.
 
-# Using the short break filter
+## Using the short break filter
 Tabs has a configurable system for controlling short/non changeover day bookings.  This will mean you can restrict when customers can book.  To enable, add the filter 'shortBreak' with the following seven digit code:
 
     http://<APIROOT>/property?shortBreak=1111111

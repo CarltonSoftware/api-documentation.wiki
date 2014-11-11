@@ -4,7 +4,7 @@ Along with the api, we also provide some supplementary iFrame products which can
 2. An Owner area
 3. A customer area
 
-Please note, before you embed these, there is a small amount of configuration required so please get in touch us before you start using these.
+**Please note, before you embed these, there is a small amount of configuration required so please get in touch us before you start.**
 
 We will now go through each of the different products in more detail.  Where you see {yourbrandcode} in code examples, you will need to replace with your own api brandcode (which is the first two letters in your api connection url).  As a test, 'zz' can be used which will connect the iframe to our test api.
 

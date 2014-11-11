@@ -329,3 +329,94 @@ Each one of the above digits signifies what type of restriction you'd like to en
 7. Short-break is not allowed as it is not within 'x' days
 
 If you wish to only display properties that are only allowed to be booked within the period you've searched for, then the config option '1111000' would be used.
+
+## Faceting results
+Along with the ability to filter properties, the `/property/facet` endpoint provides a summary of a the total amount of properties for a given search. For example:
+
+```
+> GET /property/facet
+< 
+{
+    	"area":{
+		"COAST":1
+	},
+	"location":{
+		"SOUTH":1
+	},
+	"changeDay":{
+		"Saturday":6
+	},
+	"accommodates":{
+		"10":1
+	},
+	"bedrooms":{
+		"4":1
+	},
+	"rating":{
+		"4":1
+	},
+	"pets":{
+		"true":1,
+		"false":0
+	},
+	"promote":{
+		"true":1,
+		"false":0
+	},
+	"specialOffer":{
+		"true":1,
+		"false":0
+	},
+	"attributes":{}
+}
+```
+
+The facet search is compatible with all of the search endpoint filters too so you may provide the 'filter' parameter to reduce the facet set before it starts summing data.
+
+By calling the default facet end point, the search will return a count of all of the property combinations for all default facets.  To retrieve attribute facets, you will have to specify a list of attributes you wish to facet. For example:
+
+```
+> GET /property/facet?attributes=ATTR01:ATTR04
+< 
+{
+    	"area":{
+		"COAST":1
+	},
+	"location":{
+		"SOUTH":1
+	},
+	"changeDay":{
+		"Saturday":6
+	},
+	"accommodates":{
+		"10":1
+	},
+	"bedrooms":{
+		"4":1
+	},
+	"rating":{
+		"4":1
+	},
+	"pets":{
+		"true":1,
+		"false":0
+	},
+	"promote":{
+		"true":1,
+		"false":0
+	},
+	"specialOffer":{
+		"true":1,
+		"false":0
+	},
+	"attributes":{
+		"ATTR01": 1,
+		"Washing Machine": 1,
+		"ATTR04": 1,
+		"Broadband": 1
+	}
+}
+	
+```
+
+As you can see from the example, specifying a colon separated list of attribute codes will return a corresponding list of attribute facets.

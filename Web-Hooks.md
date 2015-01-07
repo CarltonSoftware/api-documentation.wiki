@@ -1,4 +1,3 @@
-(In BETA - may be subject to change)
 Webhooks allow you to collect information about events as they happen in near real-time. Provide a URL to receive data about changes to data on the API.
 
 ## Subscribing

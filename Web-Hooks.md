@@ -10,7 +10,7 @@ http://<APIROOT>/webhook/subscribe/?url=<URL_OF_YOUR_ENDPOINT>
 
 We are using Amazon SNS to send out the notifications, more documentation can be found here - [Amazon SNS docs](http://docs.aws.amazon.com/sns/latest/dg/SendMessageToHttp.html)
 
-Once you hit the subscribe endpoint, it will be send a SubscriptionConfirmation message as below. You will need to hit the SubscribeURL to confirm your subscription.
+Once you hit the subscribe endpoint, it will be sent a SubscriptionConfirmation message as below. You will need to hit the SubscribeURL to confirm your subscription.
 
 ```
 POST / HTTP/1.1
@@ -36,6 +36,50 @@ User-Agent: Amazon Simple Notification Service Agent
   "Signature" : "EXAMPLEpH+DcEwjAPg8O9mY8dReBSwksfg2S7WKQcikcNKWLQjwu6A4VbeS0QHVCkhRS7fUQvi2egU3N858fiTDN6bkkOxYDVrY0Ad8L10Hs3zH81mtnPk5uvvolIC1CXGu43obcgFxeL3khZl8IKvO61GWB6jI9b5+gLPoBc1Q=",
   "SigningCertURL" : "https://sns.us-east-1.amazonaws.com/SimpleNotificationService-f3ecfb7224c7233fe7bb5f59f96de52f.pem"
   }
+```
+
+A typical request script would be:
+
+```
+<?php
+
+$snsFullMessage = json_decode(detectRequestBody());
+if ($snsFullMessage && property_exists($snsFullMessage, 'SubscribeURL')) {
+    echo file_get_contents($snsFullMessage->SubscribeURL);
+    die();
+} else {
+    // Connect to the api
+    \tabs\api\client\ApiClient::factory(
+       "http://{$brandCode}.api.carltonsoftware.co.uk",
+        APIKEY,
+        APISECRET
+    );
+
+    // This condition can be changed to the relevant update name (documented in the next section)
+    if ($snsFullMessage->updatename == 'PropertyUpdate') {
+        list($propref, $brandcode) = explode($snsFullMessage->updatedid);
+
+        // Now that you have the propref / brandcode
+        // You can query the api and update any local data
+        // you have stored
+    }
+}
+
+
+/**
+ * Return the post body
+ * 
+ * @return string
+ */
+function detectRequestBody() {
+    $rawInput = fopen('php://input', 'r');
+    $tempStream = fopen('php://temp', 'r+');
+    stream_copy_to_stream($rawInput, $tempStream);
+    rewind($tempStream);
+
+    return $tempStream;
+}
+
 ```
 
 ## Notification Message

@@ -30,7 +30,8 @@ This endpoint has date objects which can have three fields:
 * AC = Cancelled confirmed booking 
 
 ### fromTo
-Indicates whether the a holiday may start or end on the date. Options are:
+Indicates whether the a holiday may start or end on the date. Only used where `changeoverDay` is True.
+Options are:
 * NONE  = A booking may not START or END on this date
 * FROM  = A booking may START, but not END on this date
 * TO    = A booking may END but not START on this date

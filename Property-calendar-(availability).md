@@ -10,8 +10,9 @@ This endpoint has date objects which can have three fields:
  * `available`
  * `availabilityCode`
  * `changeoverDay`
+ * `fromTo`
 
-`available` and `changeoverDay` are self explanatory, however the availabilityCode` is not. See next section for more information.
+`available` and `changeoverDay` are self explanatory, however the `availabilityCode` and `fromTo` are not. See next section for more information.
 
 ### Availability codes
 * B  = Booked by a customer - fully paid
@@ -27,3 +28,10 @@ This endpoint has date objects which can have three fields:
 * _  = Period is available
 * A  = Cancelled provisional booking 
 * AC = Cancelled confirmed booking 
+
+### fromTo
+Indicates whether the a holiday may start or end on the date. Options are:
+* NONE  = A booking may not START or END on this date
+* FROM  = A booking may START, but not END on this date
+* TO    = A booking may END but not START on this date
+* BOTH  = A booking may START or END on this date

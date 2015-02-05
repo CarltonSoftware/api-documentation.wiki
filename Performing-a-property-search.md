@@ -148,6 +148,8 @@ The property reference:
 
     http://<APIROOT>/property?filter=reference=AW201
 
+**Note: Using the reference filter will override all other filters including availability filters. It is best not to include this search in a general property search as it may cause unexpected results.**
+
 The property name. This filter uses LIKE so partial matches are returned:
 
     http://<APIROOT>/property?filter=name=Mouse Cott

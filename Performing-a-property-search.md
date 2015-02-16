@@ -196,11 +196,11 @@ Alternatively:
 
 This would search for properties available for 3 nights starting on and only on the 20th July 2013. More of an absolute availability search.  Generally, we would only recommend using a 0 - 3 day range (that is the range used by **tabs**), larger ranges can be used if needed.
 
-One thing to note is that this search is ignoring **tabs** shortbreak rules to maximise the yield of the search results (this is opposite to the behavior in tabs).  If you wish to have the same availability to **tabs**, you must pass the 'shortBreakCheck' parameter as 'true'. For example:
+One thing to note is that this search is ignoring **tabs** shortbreak rules to maximise the yield of the search results (this is opposite to the behavior in tabs).  If you wish to have the same availability to **tabs**, you must pass the 'shortBreakCheck' parameter as 'true' and the 'shortBreakOnly' flag as 'true'. For example:
 
-    http://<APIROOT>/property?filter=fromDate=2013-07-20:nights=3:plusMinus=0&shortBreakCheck=true
+    http://<APIROOT>/property?filter=fromDate=2013-07-20:nights=3:plusMinus=0&shortBreakCheck=true&shortBreakOnly=true
 
-This would perform the previous search but also exclude properties who do not accept a short break in the   period specified.
+This would perform the previous search but also exclude properties who do not accept a short break in the   period specified. The only difference that this search has compared to **tabs** is that the minimum period to holiday is not respected.  Any cottages with a value set in the period applicable will appear in the search irrespective of when that search has occurred.
 
 ### Polygon filter (map draw)
 The polygon filter is used to filter by the latitude and longitude of

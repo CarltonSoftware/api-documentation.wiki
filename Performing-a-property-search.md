@@ -316,6 +316,7 @@ In some instances it will be required to perform full searches of the property p
 This request will return all properties but with only the id, name and property ref in the response data.  By ommitting images, attributes and descriptions makes the request significantly quicker.
 
 ## Using the short break filter
+### Please note, this method is now deprecated.
 Tabs has a configurable system for controlling short/non changeover day bookings.  This will mean you can restrict when customers can book.  To enable, add the filter 'shortBreak' with the following seven digit code:
 
     http://<APIROOT>/property?shortBreak=1111111

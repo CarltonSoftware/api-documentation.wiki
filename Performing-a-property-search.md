@@ -184,7 +184,7 @@ When searching with dates, a searchPrice field will be returned in the brands no
 ### Fuzzy Searching
 By default the api will add fuzzy searching into a date search. This means that for any Saturday search, it will also pull in other properties with a different changeover day to maximise the yield of search results. For example; If a search is done for next saturday, the search will also bring in properties which changeover on the preceding Friday or the following Sunday providing they have availability for their respective period.
 
-If this behaviour is now desired, you may alter this with a different fuzzy search.  You can provide an additional integer parameter 'plusMinus' which will provide additional flexibility to your search. For example:
+If this behaviour is not desired, you may alter this with a different fuzzy search.  You can provide an additional integer parameter 'plusMinus' which will provide additional flexibility to your search. For example:
 
     http://<APIROOT>/property?filter=fromDate=2012-10-05:nights=7:plusMinus=3
 

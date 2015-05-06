@@ -26,4 +26,4 @@ A description of the offer as entered within tabs
 
 **properties**
 An array of property id's that the last minute offer applies to.
-*Note that a property will appear in this array whether it is available or not.  To get a list of properties that have a last minute offer on and are available, you will need to perform a separate [availability search](https://github.com/CarltonSoftware/api-documentation/wiki/Performing-a-property-search#availability-filters) and perform an intersection operation.
+*Note that a property will appear in this array whether it is available or not.  To get a list of properties that have a last minute offer on and are available, you will need to perform a separate [availability search](https://github.com/CarltonSoftware/api-documentation/wiki/Performing-a-property-search#availability-filters) and perform an intersection operation.*

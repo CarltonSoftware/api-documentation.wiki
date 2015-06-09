@@ -47,4 +47,43 @@ Details of any special offers are included in the JSON returned from both /prope
 * B - This discount will treat the current week as a different price band
 
 ## Getting a price with a special offer applied
-All prices returned when you create either a booking-enquiry or booking will automatically have the special offer applied to the basicPrice field, so you don't need to do any calculation yourself.
+All prices returned when you create either a booking-enquiry or booking will automatically have the special offer applied to the basicPrice field, so you don't need to do any calculation yourself.  The amount discounted will also be shown in the specialOffer node:
+
+```
+{
+    "id": "mousecott_ss",
+    "propertyRef": "mousecott",
+    "brandCode": "SS",
+    "fromDate": "2012-07-01",
+    "toDate": "2012-07-08",
+    "partySize": 5,
+    "pets": 2,
+    "available": true,
+    "price": {
+        "outstandingBalance": 168.45,
+        "basicPrice": 123.45,
+        "extras": {
+            "PET": {
+                "quantity": 2,
+                "description": "Pet Fee",
+                "price": 10.00,
+                "totalPrice": 20.00,
+                "type": "compulsory"
+            },
+            "BKFE": {
+                "quantity": 1,
+                "description": "Booking Fee",
+                "price": 25.00,
+                "totalPrice": 25.00,
+                "type": "compulsory"
+            }
+        },
+        "totalPrice": 168.45,
+        "securityDeposit": 100.00,
+        "depositAmount": 100.00,
+        "specialOffer": {
+            "saving": 10.00
+        }
+    }
+}
+```

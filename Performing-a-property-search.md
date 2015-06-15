@@ -379,7 +379,7 @@ The facet search is compatible with all of the search endpoint filters too so yo
 By calling the default facet end point, the search will return a count of all of the property combinations for all default facets.  To retrieve attribute facets, you will have to specify a list of attributes you wish to facet. For example:
 
 ```
-> GET /property/facet?attributes=ATTR01:ATTR04
+> GET /property/facet?facetAttributes=ATTR01:ATTR04
 < 
 {
     	"area":{

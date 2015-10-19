@@ -254,12 +254,14 @@ to the value:
 It is also possible to sort by multiple attributes by separating them with a
 colon:
 
-    http://<APIROOT>/property?orderBy=price_asc:bedrooms_desc
+    http://<APIROOT>/property?orderBy=stars_desc:bedrooms_desc
 
 The sorting values will be used in the order they are specified, in the
-example above it would sort by price and then by bedrooms. There is no limit
+example above it would sort by star grading and then by bedrooms. There is no limit
 to the number of values used to sort, however bear in mind that URLs cannot
 exceed 2000 characters.
+
+PLEASE NOTE: Ordering by price can not be combined with other attributes it will override any others specified.
 
 **Some more examples**
 

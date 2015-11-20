@@ -57,7 +57,7 @@ if ($snsFullMessage && property_exists($snsFullMessage, 'SubscribeURL')) {
 
     // This condition can be changed to the relevant update name (documented in the next section)
     if ($snsFullMessage->updatename == 'PropertyUpdate') {
-        list($propref, $brandcode) = explode($snsFullMessage->updatedid);
+        list($propref, $brandcode) = explode($snsFullMessage->Message->updatedid);
 
         // Now that you have the propref / brandcode
         // You can query the api and update any local data

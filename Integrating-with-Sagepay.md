@@ -41,7 +41,7 @@ If the sagePay callback specifies a surcharge the use one of the following -
 
 4 -  Payment type "balance-ccc".  Balance/Full payment including credit card charge.
 
-For 3 and 4 you will also need to add a Credit Card Charge (CCC) extra using the [extra endpoint] (http://docs.carltonsoftware.apiary.io/#put-%2Fbooking%2Fc70175835bda68846e%2Fextra%2FPET) This does not apply to payments made on the tabsbooking endpoint, in this case Tabs automatically adds the CCC extra when the payment is added to Tabs if it is greater that the amount outstanding on the booking.  You may find the percentage amount charges for credit card fees in the GET /api/setting endpoint but please contact the agency you are working with to confirm what their credit card fees are.
+For 3 and 4 you will also need to add a Credit Card Charge (CCC) extra using the [extra endpoint] (http://docs.carltonsoftware.apiary.io/#put-%2Fbooking%2Fc70175835bda68846e%2Fextra%2FPET) This does not apply to payments made on the tabsbooking endpoint, in this case Tabs automatically adds the CCC extra when the payment is added to Tabs if it is greater that the amount outstanding on the booking.  **You may find the percentage amount charged for credit card fees in the GET /api/setting endpoint but please contact the agency you are working with to confirm what their credit card fees are.**
 
 For new bookings, the amount specified in the [payment endpoint](http://docs.carltonsoftware.apiary.io/#post-%2Fbooking%2Fc70175835bda68846e%2Fpayment) post must match the total amount of the transaction (including any surcharges that may have been applied).
 

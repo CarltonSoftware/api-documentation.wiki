@@ -79,4 +79,6 @@ Resized Image:
 ![Resized Image](https://raw.github.com/CarltonSoftware/api-documentation/master/wiki-images/1212-smart-end.jpg)
 
 ## Caching
-Generated images are cached on the API for a period of time, but we strongly recommend you perform your own caching in order to optimize the user experience for your customers.
+Generated images are cached on the API for a period of time, but we strongly recommend you perform your own caching in order to optimize the user experience for your customers.  
+
+It's worth noting that every time an image changes on the api, its filename also changes (see the prefix on each filename).  To cache your images all thats required is a quick existance check, if the file exists, serve it from disk, otherwise serve it from the api and save it to disk.

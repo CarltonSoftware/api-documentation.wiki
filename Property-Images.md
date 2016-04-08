@@ -29,8 +29,8 @@ All requests to the image generator take the following format:
 
     http://<APIROOT>/image/{type}/{width}x{height}/{filename}
 
-## Original
-The original image type returns the highest resolution image available.
+## Original / Normal
+The original / normal image type returns the highest resolution image available.
 
     http://<APIROOT>/image/original/1x1/{filename}
 

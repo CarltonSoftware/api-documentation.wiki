@@ -29,8 +29,8 @@ All requests to the image generator take the following format:
 
     http://<APIROOT>/image/{type}/{width}x{height}/{filename}
 
-## Original / Normal
-The original / normal image type returns the highest resolution image available.
+## Original
+The original image type returns the highest resolution image available.
 
     http://<APIROOT>/image/original/1x1/{filename}
 
@@ -40,6 +40,8 @@ Note that the 'width' and 'height' fields are ignored
 The fixed width image type scales the image so that the width of the image is a set length.  To return an image that is 400px wide, you would use the following:
 
     http://<APIROOT>/image/width/400x1/{filename}
+
+The 'normal' image type is an alias of fixed width images.
 
 ## Fixed height
 The fixed height image type scales the image so that the height of the image is a set length.  To return an image that is 550px tall, you would use the following:

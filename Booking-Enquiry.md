@@ -31,7 +31,10 @@ A booking enquiry is used to check that the dates of a booking are allowed, and 
             }
         },
         "totalPrice": 168.45,
-        "securityDeposit": 100.00
+        "securityDeposit": 100.00,
+        "specialOffer": {
+            "saving": 0
+        }
     }
 }
 ```

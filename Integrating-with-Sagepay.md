@@ -45,4 +45,4 @@ For 3 and 4 you will also need to add a Credit Card Charge (CCC) extra using the
 
 For new bookings, the amount specified in the [payment endpoint](http://docs.carltonsoftware.apiary.io/#reference/booking-resources/booking-payments/add-a-payment) post must match the total amount of the transaction (including any surcharges that may have been applied).
 
-For existing bookings, the payment amount must equal the balance outstanding excluding any credit card charges that may have been applied (the payment amount is specified in the endpoint http://docs.carltonsoftware.apiary.io/#reference/booking-resources/booking-payments/add-a-payment).  Existing booking payments must also use the PAYMENT TxType rather than the DEFERRED method.
+For existing bookings, the payment amount must equal the balance outstanding excluding any credit card charges that may have been applied (the payment amount is specified in the endpoint http://docs.carltonsoftware.apiary.io/#reference/tabs-bookings/payments/add-a-payment).  Existing booking payments must also use the PAYMENT TxType rather than the DEFERRED method.

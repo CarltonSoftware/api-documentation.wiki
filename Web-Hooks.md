@@ -43,9 +43,9 @@ A typical request script would be:
 ```
 <?php
 
-$snsFullMessage = json_decode(detectRequestBody());
-if ($snsFullMessage && property_exists($snsFullMessage, 'SubscribeURL')) {
-    echo file_get_contents($snsFullMessage->SubscribeURL);
+$snsFullMessage = detectRequestBody();
+if ($snsFullMessage && isset($snsFullMessage['SubscribeURL'])) {
+    echo file_get_contents($snsFullMessage['SubscribeURL']);
     die();
 } else {
     // Connect to the api

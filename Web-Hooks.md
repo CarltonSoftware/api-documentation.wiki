@@ -5,7 +5,7 @@ Webhooks allow you to collect information about events as they happen in near re
 To subscribe to the webhooks just hit this endpoint giving it the url of your endpoint that is set up to receive notifications.
 
 ```
-http://<APIROOT>/webhook/subscribe/?url=<URL_OF_YOUR_ENDPOINT>
+http://<APIROOT>/legacy/webhook/subscribe/?url=<URL_OF_YOUR_ENDPOINT>
 ```
 
 We are using Amazon SNS to send out the notifications, more documentation can be found here - [Amazon SNS docs](http://docs.aws.amazon.com/sns/latest/dg/SendMessageToHttp.html)

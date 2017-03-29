@@ -5,7 +5,7 @@ Webhooks allow you to collect information about events as they happen in near re
 To subscribe to the webhooks just hit this endpoint giving it the url of your endpoint that is set up to receive notifications.
 
 ```
-http://<APIROOT>/legacy/webhook/subscribe/?url=<URL_OF_YOUR_ENDPOINT>
+http://<APIROOT>/webhook/subscribe/?url=<URL_OF_YOUR_ENDPOINT>
 ```
 
 We are using Amazon SNS to send out the notifications, more documentation can be found here - [Amazon SNS docs](http://docs.aws.amazon.com/sns/latest/dg/SendMessageToHttp.html)
@@ -65,19 +65,18 @@ if ($snsFullMessage && property_exists($snsFullMessage, 'SubscribeURL')) {
     }
 }
 
-
 /**
  * Return the post body
  * 
  * @return string
  */
 function detectRequestBody() {
-    $rawInput = fopen('php://input', 'r');
-    $tempStream = fopen('php://temp', 'r+');
-    stream_copy_to_stream($rawInput, $tempStream);
-    rewind($tempStream);
+        $data = json_decode(file_get_contents('php://input'), true);
+        if (JSON_ERROR_NONE !== json_last_error() || !is_array($data)) {
+            throw new \RuntimeException('Invalid POST data.');
+        }
 
-    return $tempStream;
+	return $data;
 }
 
 ```

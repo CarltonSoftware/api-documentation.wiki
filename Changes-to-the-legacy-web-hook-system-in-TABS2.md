@@ -93,3 +93,36 @@ When using tabs2, the notification body will change to the following:
 ```
 
 Note the change of structure.  The property reference is now stored in Message->newdata->tabspropref and you should use this to then update any caches you have stored.  
+
+### Entity Names
+Below is a list of entity names which you will encounter when a web hook fires:
+* Property
+* PropertyAvailability
+* Customer
+* Owner
+* Supplier
+* TabsUser
+* Booking
+* BookingCustomer
+* BookingExtra
+* BrochureProperty
+* Inspection
+* PartySizePrice
+* PartySizePricing
+* Price
+* PropertyBookingBrandInstruction
+* PropertyBranding
+* PropertyChangeDayTemplate
+* PropertyCommission
+* PropertyMarketingBrandGroupingValue
+* PropertyOffice
+* PropertyOwner
+* PropertyOwnerPaymentTerms
+* PropertySecurityDeposit
+* PropertySecurityFeature
+* PropertySupplierService
+* Room
+* RoomImage
+* ServiceCharge
+* ServiceChargeBookingEvent
+* Target

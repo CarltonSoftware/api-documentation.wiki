@@ -85,7 +85,7 @@ When using tabs2, the notification body will change to the following:
             "tabspropref": "ABC123" // The old tabs reference.  This is the property reference you will need to update your legacy cache
         }
     },
-    "Timestamp": "1105_NO",
+    "Timestamp": "2012-04-26T20:45:04.751Z",
     "SignatureVersion": "",
     "Signature": "0.38745900 1387092819",
     "UnsubscribeURL": "https://sns..."

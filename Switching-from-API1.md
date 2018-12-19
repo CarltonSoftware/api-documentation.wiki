@@ -69,4 +69,6 @@ This is converted into boolean ```allowBookingOnWeb``` flags for 'this year' and
 ### Rate Limiting
 API 2 performs rate limiting, whereas API 1 doesn't.  Once an application has reached it's assigned limit it will start receiving 429 errors until the limit has reset.
 
-Limits are based on the APIKEY that is present within the query string of requests.  Note that if the APIKEY is sent as a POST field on POST requests, a much stricter limit is applied.  This stricter limit can be avoided by placing the APIKEY field in the query string on POST requests (this is what the API client that we provide does)
+Limits are based on the APIKEY that is present within the query string of requests.  Note that if the APIKEY is sent as a POST field on POST requests, a much stricter limit is applied.  This stricter limit can be avoided by placing the APIKEY field in the query string on POST requests (this is what the API client that we provide does).
+
+If you are using our api client, make sure you are using the latest version! Updates have been added in to the client which will handle any rate limiting caused by not adding the APIKEY parameter into the query string when doing PUT/POST requests.

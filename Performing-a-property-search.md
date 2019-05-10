@@ -313,7 +313,7 @@ bookmarking of the results without modifying the order of results.
 ## Optimising Searches
 In some instances it will be required to perform full searches of the property portfolio and return all of the results found (if perhaps an index is required into a third party piece of software).  Returning all of the property data in one request will be costly and will take time to do.  To speed this request up, a field parameter can be added to the request that can be configured to only return the fields that are required.  For example:
 
-    http://<APIROOT>/property?pageSize=9999&fields=id:name:propertyRef
+    http://<APIROOT>/property?pageSize=50&fields=id:name:propertyRef
 
 This request will return all properties but with only the id, name and property ref in the response data.  By ommitting images, attributes and descriptions makes the request significantly quicker.
 

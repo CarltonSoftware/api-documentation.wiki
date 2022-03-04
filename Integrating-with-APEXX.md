@@ -12,7 +12,7 @@ https://sandmgw.apexxfintech.com/mgw/v2/api/doc
 
 This documentation was written as a guide to help integrate a website with APEXX Hosted Transactions.  The mechanism relies on several actions from the initiating website.
 
-1. Initialise an inframe by posting the transaction registration request to APEXX. See APEXX documentation for more details https://sandmgw.apexxfintech.com/mgw/v2/api/doc#operation/cupHostedPayUsingPOST.  
+1. Initialise an inframe by posting the transaction registration request to APEXX. See APEXX documentation for more details https://sandmgw.apexxfintech.com/mgw/v2/api/doc#tag/Transaction-Hosted .  
 
 2. The transaction request will include a return_url which APEXX will redirect the customer to on completion.
 
